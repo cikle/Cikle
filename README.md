@@ -8,9 +8,7 @@ Most of my code is written by a team of AI agents that I designed and run on my 
 
 ### Projects
 
-<a href="https://github.com/Cikle/nine-lives"><img src="cards/nine-lives.svg?v=1" alt="nine-lives: a Claude Code plugin that stops force-pushes, leaked keys and destructive deletes before they run, and tells Claude the safe way instead. JavaScript, Node.js, Claude Code." width="100%"/></a>
-
-<a href="https://github.com/Cikle/verdict"><img src="cards/verdict.svg?v=3" alt="Verdict (hackathon entry): lock a trading rule before you test it. Verdict runs it against 1,000 random look-alike rules and saves the result on a blockchain, so nobody can change it later." width="100%"/></a>
+<a href="https://github.com/Cikle/nine-lives"><img src="cards/nine-lives.svg?v=2" alt="nine-lives: a Claude Code plugin that stops force-pushes, leaked keys and destructive deletes before they run, and tells Claude the safe way instead. JavaScript, Node.js, Claude Code." width="49%"/></a> <a href="https://github.com/Cikle/verdict"><img src="cards/verdict.svg?v=4" alt="Verdict (hackathon entry): lock a trading rule before you test it. Verdict runs it against 1,000 random look-alike rules and saves the result on a blockchain, so nobody can change it later." width="49%"/></a>
 
 <a href="https://github.com/Cikle/storify"><img src="cards/storify.svg?v=2" alt="storify: inventory app for small shops with barcode scanning, offline use, low-stock warnings and CSV or PDF export. Flutter." width="49%"/></a> <a href="https://github.com/Cikle/lohnify"><img src="cards/lohnify.svg?v=2" alt="lohnify: works out your Swiss net salary from your gross pay, with social security, pension fund and cantonal tax deductions. Flutter." width="49%"/></a>
 
